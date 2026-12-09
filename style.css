@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background: #111827;
+  font-family: Arial, sans-serif;
+  color: #f9fafb;
+}
+
+.todo-card {
+  width: min(90%, 480px);
+  min-width: 0;
+  padding: 32px;
+  border-radius: 20px;
+  background: #1f2937;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 2px solid #4b5563;
+  border-radius: 999px;
+  background: #111827;
+  color: #f9fafb;
+  font-size: 16px;
+}
+
+.todo-form input::placeholder {
+  color: #9ca3af;
+}
+
+.todo-form input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+.todo-form button,
+.delete-button {
+  border: 0;
+  border-radius: 999px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.todo-form button {
+  padding: 12px 18px;
+}
+
+.todo-form button:hover,
+.delete-button:hover {
+  background: #3730a3;
+}
+
+.todo-list {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.task-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.done-checkbox-label {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  place-items: center;
+  cursor: pointer;
+}
+
+.done-checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: #4f46e5;
+}
+
+.todo-item:last-child {
+  border-bottom: 0;
+}
+
+.task-text {
+  overflow-wrap: anywhere;
+}
+
+.task-text.done {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 8px 12px;
+  background: #ef4444;
+}
+
+.delete-button:hover {
+  background: #b91c1c;
+}
+
+.clear-all-button {
+  width: 100%;
+  margin-top: 16px;
+  min-height: 44px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #6b7280;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.clear-all-button:hover {
+  background: #4b5563;
+}
